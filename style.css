@@ -1,0 +1,12 @@
+body{
+margin:0;
+background:#000;
+overflow:hidden;
+}
+
+video{
+width:100vw;
+height:100vh;
+object-fit:cover;
+transition:0.3s;
+}
